@@ -4,15 +4,16 @@ This repository documents my participation in the Rome Protocol Testnet. It incl
 #
 
 **🔗 Official Links**
-📖 Docs: Rome Docs
 
-🛠️ dApp Portal: Rome dApps Testnet
+📖 Docs: [Rome Docs](https://docs.rome.builders/)
 
-🔍 Explorer: Rome Explorer
+🛠️ dApp Portal: [Rome dApps Testnet](https://dapps.testnet.romeprotocol.xyz/)
 
-💾 GitHub: rome-labs
+🔍 Explorer: [Rome Explorer](https://rome.testnet.romeprotocol.xyz:1000/)
 
-💧 Faucet: Rome Faucet
+💾 GitHub: [rome-labs](https://github.com/rome-labs)
+
+💧 Faucet: [Rome Faucet](https://rome.testnet.romeprotocol.xyz/request_airdrop)
 
 #
 
